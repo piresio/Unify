@@ -50,10 +50,7 @@ Kirigami.Dialog {
                 Layout.fillWidth: true
                 wrapMode: QQC2.Label.WordWrap
                 textFormat: QQC2.Label.RichText
-                text: i18n("When you click a link in a service, it opens in an <b>overlay</b> where you can choose to:<br>" +
-                    "• <b>Open in Service</b> — Navigate the service to that URL<br>" +
-                    "• <b>Open in Browser</b> — Open in your default browser<br><br>" +
-                    "<b>Tip:</b> Hold <b>Ctrl</b> while clicking a link to open it directly in your browser, bypassing the overlay.")
+                text: i18n("When a link in a service opens in a new window or tab (for example, links with <b>target=\"_blank\"</b>), it opens in your <b>default system browser</b> instead of a new tab inside Unify.")
             }
 
             Kirigami.Separator {

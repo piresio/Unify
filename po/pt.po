@@ -1,0 +1,1091 @@
+# Unify translations.
+# Copyright (C) 2026 Unify contributors
+# This file is distributed under the same license as the Unify package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Unify 0.7.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-14 21:13+0000\n"
+"PO-Revision-Date: 2026-07-14 21:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: Portuguese <>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: po/rc.cpp:1 rc.cpp:1
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#: po/rc.cpp:2 rc.cpp:2
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: src/core/configmanager.cpp:461
+#, kde-format
+msgctxt "Language selection"
+msgid "System Default"
+msgstr "Padrão do Sistema"
+
+#: src/qml/Main.qml:40 src/qml/Main.qml:306 src/qml/Main.qml:348
+#: src/qml/Main.qml:743
+#, kde-format
+msgid "Unify - Web app aggregator"
+msgstr "Unify - Agregador de aplicações web"
+
+#: src/qml/Main.qml:504 src/qml/Main.qml:538
+#, kde-format
+msgid "Download completed: %1"
+msgstr "Transferência concluída: %1"
+
+#: src/qml/Main.qml:517
+#, kde-format
+msgid "Confirm Download"
+msgstr "Confirmar Transferência"
+
+#: src/qml/Main.qml:558
+#, kde-format
+msgid "Do you want to download this file?"
+msgstr "Deseja transferir este ficheiro?"
+
+#: src/qml/Main.qml:568
+#, kde-format
+msgid "File: %1"
+msgstr "Ficheiro: %1"
+
+#: src/qml/Main.qml:580
+#, kde-format
+msgctxt "@title:window"
+msgid "Unify - %1"
+msgstr "Unify - %1"
+
+#: src/qml/Main.qml:581
+#, kde-format
+msgctxt "@title:window"
+msgid "Unify"
+msgstr "Unify"
+
+#: src/qml/Main.qml:642 src/qml/drawers/WorkspaceDrawer.qml:92
+#, kde-format
+msgid "Settings"
+msgstr "Definições"
+
+#: src/qml/Main.qml:940
+#, kde-format
+msgid "Unmute All"
+msgstr "Reativar Som de Todos"
+
+#: src/qml/Main.qml:960 src/qml/components/ServiceIconButton.qml:190
+#, kde-format
+msgid "Refresh Service"
+msgstr "Atualizar Serviço"
+
+#: src/qml/Main.qml:979
+#, kde-format
+msgid "Zoom: %1%"
+msgstr "Zoom: %1%"
+
+#: src/qml/Main.qml:1000
+#, kde-format
+msgid "Zoom Out"
+msgstr "Reduzir Zoom"
+
+#: src/qml/Main.qml:1018
+#, kde-format
+msgid "Zoom In"
+msgstr "Aumentar Zoom"
+
+#: src/qml/Main.qml:1024 src/qml/Main.qml:1041
+#, kde-format
+msgid "Reset Zoom"
+msgstr "Repor Zoom"
+
+#: src/qml/Main.qml:1045
+#, kde-format
+msgid "Zoom: %1% - Click to reset"
+msgstr "Zoom: %1% - Clique para repor"
+
+#: src/qml/Main.qml:1051 src/qml/dialogs/ServiceDialog.qml:51
+#, kde-format
+msgid "Add Service"
+msgstr "Adicionar Serviço"
+
+#: src/qml/components/DetachedServiceWindow.qml:36
+#, kde-format
+msgid "Detached"
+msgstr "Destacado"
+
+#: src/qml/components/DetachedServiceWindow.qml:114
+#, kde-format
+msgid "Refresh"
+msgstr "Atualizar"
+
+#: src/qml/components/DetachedServiceWindow.qml:125
+#, kde-format
+msgid "Reattach"
+msgstr "Reanexar"
+
+#: src/qml/components/NowPlayingIndicator.qml:37
+#, kde-format
+msgctxt "@label:button Number of services playing audio"
+msgid "%1 playing"
+msgstr "%1 em reprodução"
+
+#: src/qml/components/NowPlayingIndicator.qml:56
+#, kde-format
+msgid "Playing:"
+msgstr "A reproduzir:"
+
+#: src/qml/components/NowPlayingIndicator.qml:218
+#, kde-format
+msgctxt "@title:menu"
+msgid "Playing Services"
+msgstr "Serviços em Reprodução"
+
+#: src/qml/components/ServiceIconButton.qml:173
+#, kde-format
+msgid "Remove from Favorites"
+msgstr "Remover dos Favoritos"
+
+#: src/qml/components/ServiceIconButton.qml:173
+#, kde-format
+msgid "Add to Favorites"
+msgstr "Adicionar aos Favoritos"
+
+#: src/qml/components/ServiceIconButton.qml:184
+#: src/qml/dialogs/ServiceDialog.qml:51
+#, kde-format
+msgid "Edit Service"
+msgstr "Editar Serviço"
+
+#: src/qml/components/ServiceIconButton.qml:197
+#, kde-format
+msgid "Unmute Service"
+msgstr "Reativar Som do Serviço"
+
+#: src/qml/components/ServiceIconButton.qml:197
+#, kde-format
+msgid "Mute Service"
+msgstr "Silenciar Serviço"
+
+#: src/qml/components/ServiceIconButton.qml:211
+#, kde-format
+msgid "Move Service Up"
+msgstr "Mover Serviço para Cima"
+
+#: src/qml/components/ServiceIconButton.qml:222
+#, kde-format
+msgid "Move Service Down"
+msgstr "Mover Serviço para Baixo"
+
+#: src/qml/components/ServiceIconButton.qml:235
+#, kde-format
+msgid "Reattach Service"
+msgstr "Reanexar Serviço"
+
+#: src/qml/components/ServiceIconButton.qml:235
+#, kde-format
+msgid "Detach Service"
+msgstr "Destacar Serviço"
+
+#: src/qml/components/ServiceIconButton.qml:242
+#, kde-format
+msgid "Enable Service"
+msgstr "Ativar Serviço"
+
+#: src/qml/components/ServiceIconButton.qml:242
+#, kde-format
+msgid "Disable Service"
+msgstr "Desativar Serviço"
+
+#: src/qml/components/ServiceTabBar.qml:78
+#, kde-format
+msgid "Open in Main Service Tab"
+msgstr "Abrir no Separador Principal do Serviço"
+
+#: src/qml/components/ServiceTabBar.qml:86
+#, kde-format
+msgid "Open in External Browser"
+msgstr "Abrir no Navegador Externo"
+
+#: src/qml/components/ServiceTabBar.qml:102
+#: src/qml/components/ServiceWebView.qml:104
+#, kde-format
+msgid "Loading..."
+msgstr "A carregar..."
+
+#: src/qml/components/ServiceWebView.qml:381
+#, kde-format
+msgid "Service Disabled"
+msgstr "Serviço Desativado"
+
+#: src/qml/components/ServiceWebView.qml:382
+#, kde-format
+msgid "This service is currently disabled. Enable it to use this web service."
+msgstr "Este serviço está atualmente desativado. Ative-o para utilizar este serviço web."
+
+#: src/qml/components/ServiceWebView.qml:389
+#, kde-format
+msgid "Loading %1..."
+msgstr "A carregar %1..."
+
+#: src/qml/components/ServicesSidebar.qml:357
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Menu"
+msgstr "Menu"
+
+#: src/qml/components/WebViewStack.qml:590
+#, kde-format
+msgid "No favorite services yet"
+msgstr "Ainda não há serviços favoritos"
+
+#: src/qml/components/WebViewStack.qml:590
+#, kde-format
+msgid "No services in workspace"
+msgstr "Sem serviços neste espaço de trabalho"
+
+#: src/qml/components/WebViewStack.qml:591
+#, kde-format
+msgid "Right-click on any service and select 'Add to Favorites' to see it here"
+msgstr "Clique com o botão direito num serviço e selecione \"Adicionar aos Favoritos\" para o ver aqui"
+
+#: src/qml/components/WebViewStack.qml:591
+#, kde-format
+msgid "Add your first web service to get started"
+msgstr "Adicione o seu primeiro serviço web para começar"
+
+#: src/qml/components/WorkspacesBar.qml:52
+#, kde-format
+msgid "Favorites"
+msgstr "Favoritos"
+
+#: src/qml/components/WorkspacesBar.qml:63
+#: src/qml/drawers/WorkspaceDrawer.qml:35
+#, kde-format
+msgid "All Services"
+msgstr "Todos os Serviços"
+
+#: src/qml/dialogs/DesktopMediaDialog.qml:11
+#, kde-format
+msgid "Share Your Screen"
+msgstr "Partilhar o Seu Ecrã"
+
+#: src/qml/dialogs/DesktopMediaDialog.qml:35
+#, kde-format
+msgid "What do you want to share?"
+msgstr "O que deseja partilhar?"
+
+#: src/qml/dialogs/DesktopMediaDialog.qml:44
+#, kde-format
+msgid "A Window"
+msgstr "Uma Janela"
+
+#: src/qml/dialogs/DesktopMediaDialog.qml:58
+#, kde-format
+msgid "A Screen"
+msgstr "Um Ecrã"
+
+#: src/qml/dialogs/PermissionDialog.qml:14
+#, kde-format
+msgid "Permission Request"
+msgstr "Pedido de Permissão"
+
+#: src/qml/dialogs/PermissionDialog.qml:36
+#, kde-format
+msgid "Allow %1 to "
+msgstr "Permitir que %1 "
+
+#: src/qml/dialogs/PermissionDialog.qml:39
+#, kde-format
+msgid "access your location information?"
+msgstr "aceda à sua localização?"
+
+#: src/qml/dialogs/PermissionDialog.qml:42
+#, kde-format
+msgid "access your microphone?"
+msgstr "aceda ao seu microfone?"
+
+#: src/qml/dialogs/PermissionDialog.qml:45
+#, kde-format
+msgid "access your webcam?"
+msgstr "aceda à sua câmara?"
+
+#: src/qml/dialogs/PermissionDialog.qml:48
+#, kde-format
+msgid "access your microphone and webcam?"
+msgstr "aceda ao seu microfone e câmara?"
+
+#: src/qml/dialogs/PermissionDialog.qml:51
+#, kde-format
+msgid "show notifications on your desktop?"
+msgstr "mostre notificações no seu ambiente de trabalho?"
+
+#: src/qml/dialogs/PermissionDialog.qml:54
+#, kde-format
+msgid "capture audio and video of your desktop?"
+msgstr "capture áudio e vídeo do seu ambiente de trabalho?"
+
+#: src/qml/dialogs/PermissionDialog.qml:57
+#, kde-format
+msgid "access unknown or unsupported permission type [%1]?"
+msgstr "aceda a um tipo de permissão desconhecido ou não suportado [%1]?"
+
+#: src/qml/dialogs/ServiceDialog.qml:191
+#, kde-format
+msgid "Service Name:"
+msgstr "Nome do Serviço:"
+
+#: src/qml/dialogs/ServiceDialog.qml:192
+#, kde-format
+msgid "Enter service name"
+msgstr "Introduza o nome do serviço"
+
+#: src/qml/dialogs/ServiceDialog.qml:198
+#, kde-format
+msgid "Service URL:"
+msgstr "URL do Serviço:"
+
+#: src/qml/dialogs/ServiceDialog.qml:199
+#, kde-format
+msgid "Enter service URL"
+msgstr "Introduza o URL do serviço"
+
+#: src/qml/dialogs/ServiceDialog.qml:208
+#, kde-format
+msgid ""
+"URL must start with http://, https://, or be a valid domain (e.g., example."
+"com)"
+msgstr ""
+"O URL deve começar com http://, https://, ou ser um domínio válido (ex.: "
+"example.com)"
+
+#: src/qml/dialogs/ServiceDialog.qml:213
+#, kde-format
+msgid "⚠️ Using HTTP is not secure. Your connection will not be encrypted."
+msgstr "⚠️ Utilizar HTTP não é seguro. A sua ligação não será encriptada."
+
+#: src/qml/dialogs/ServiceDialog.qml:222
+#, kde-format
+msgid "For security, we recommend using HTTPS."
+msgstr "Por segurança, recomendamos a utilização de HTTPS."
+
+#: src/qml/dialogs/ServiceDialog.qml:233
+#, kde-format
+msgid "Use service favicon in sidebar"
+msgstr "Utilizar o favicon do serviço na barra lateral"
+
+#: src/qml/dialogs/ServiceDialog.qml:244
+#, kde-format
+msgid ""
+"When enabled, the service's favicon will be displayed in the sidebar instead "
+"of the selected icon"
+msgstr ""
+"Quando ativado, o favicon do serviço será apresentado na barra lateral em "
+"vez do ícone selecionado"
+
+#: src/qml/dialogs/ServiceDialog.qml:313
+#, kde-format
+msgid ""
+"Click to use Google favicon\n"
+"\n"
+"Google favicon service with automatic fallback to root domain"
+msgstr ""
+"Clique para utilizar o favicon do Google\n"
+"\n"
+"Serviço de favicon do Google com alternativa automática para o domínio raiz"
+
+#: src/qml/dialogs/ServiceDialog.qml:370
+#, kde-format
+msgid ""
+"Click to use IconHorse favicon\n"
+"\n"
+"Alternative favicon service that may have icons not available on Google"
+msgstr ""
+"Clique para utilizar o favicon do IconHorse\n"
+"\n"
+"Serviço de favicon alternativo que pode ter ícones não disponíveis no Google"
+
+#: src/qml/dialogs/ServiceDialog.qml:376
+#, kde-format
+msgid "Selected: Google"
+msgstr "Selecionado: Google"
+
+#: src/qml/dialogs/ServiceDialog.qml:376
+#, kde-format
+msgid "Selected: IconHorse"
+msgstr "Selecionado: IconHorse"
+
+#: src/qml/dialogs/ServiceDialog.qml:384
+#, kde-format
+msgid "Icon URL:"
+msgstr "URL do Ícone:"
+
+#: src/qml/dialogs/ServiceDialog.qml:385
+#, kde-format
+msgid "Enter icon URL"
+msgstr "Introduza o URL do ícone"
+
+#: src/qml/dialogs/ServiceDialog.qml:401
+#, kde-format
+msgid "Or select a custom icon"
+msgstr "Ou selecione um ícone personalizado"
+
+#: src/qml/dialogs/ServiceDialog.qml:409
+#, kde-format
+msgid "Choose icon from system"
+msgstr "Escolher ícone do sistema"
+
+#: src/qml/dialogs/ServiceDialog.qml:414
+#, kde-format
+msgid "Workspace:"
+msgstr "Espaço de Trabalho:"
+
+#: src/qml/dialogs/ServiceDialog.qml:432
+#, kde-format
+msgid "Use isolated storage"
+msgstr "Utilizar armazenamento isolado"
+
+#: src/qml/dialogs/ServiceDialog.qml:437
+#, kde-format
+msgid ""
+"This option cannot be changed after the service is created. Delete and "
+"recreate the service if you need to change this setting."
+msgstr ""
+"Esta opção não pode ser alterada depois de o serviço ser criado. Elimine e "
+"recrie o serviço se precisar de alterar esta definição."
+
+#: src/qml/dialogs/ServiceDialog.qml:437
+#, kde-format
+msgid ""
+"When enabled, this service will have its own separate cookies, login "
+"sessions, and data. Useful for having multiple accounts of the same service."
+msgstr ""
+"Quando ativado, este serviço terá os seus próprios cookies, sessões de "
+"início de sessão e dados separados. Útil para ter várias contas do mesmo "
+"serviço."
+
+#: src/qml/dialogs/ServiceDialog.qml:442
+#, kde-format
+msgid "Notification Selector:"
+msgstr "Seletor de Notificações:"
+
+#: src/qml/dialogs/ServiceDialog.qml:443
+#, kde-format
+msgid "e.g., document.querySelector('span.counter')"
+msgstr "ex.: document.querySelector('span.counter')"
+
+#: src/qml/dialogs/ServiceDialog.qml:446
+#, kde-format
+msgid ""
+"CSS selector to extract notification count from page content. Use document."
+"querySelector() syntax. Example: document.querySelector('a[data-"
+"testid=\"navigation-link:almost-all-mail\"] span.navigation-counter-item')."
+"textContent"
+msgstr ""
+"Seletor CSS para extrair a contagem de notificações do conteúdo da página. "
+"Utilize a sintaxe document.querySelector(). Exemplo: document."
+"querySelector('a[data-testid=\"navigation-link:almost-all-mail\"] span."
+"navigation-counter-item').textContent"
+
+#: src/qml/dialogs/ServiceDialog.qml:462 src/qml/dialogs/ServiceDialog.qml:521
+#, kde-format
+msgid "Delete Service"
+msgstr "Eliminar Serviço"
+
+#: src/qml/dialogs/ServiceDialog.qml:526
+#, kde-format
+msgid ""
+"Are you sure you want to delete this service? This action cannot be undone."
+msgstr ""
+"Tem a certeza de que deseja eliminar este serviço? Esta ação não pode ser "
+"desfeita."
+
+#: src/qml/dialogs/TipsDialog.qml:9
+#, kde-format
+msgid "Tips & Settings"
+msgstr "Dicas e Definições"
+
+#: src/qml/dialogs/TipsDialog.qml:24
+#, kde-format
+msgid "Keyboard Shortcuts"
+msgstr "Atalhos de Teclado"
+
+#: src/qml/dialogs/TipsDialog.qml:31
+#, kde-format
+msgid ""
+"<b>Ctrl + 1, 2, 3...</b> — Switch between services in the current "
+"workspace<br>"
+msgstr ""
+"<b>Ctrl + 1, 2, 3...</b> — Alternar entre serviços no espaço de trabalho "
+"atual<br>"
+
+#: src/qml/dialogs/TipsDialog.qml:46
+#, kde-format
+msgid "Link Handling"
+msgstr "Gestão de Links"
+
+#: src/qml/dialogs/TipsDialog.qml:53
+#, kde-format
+msgid ""
+"When a link in a service opens in a new window or tab (for example, links "
+"with <b>target=\"_blank\"</b>), it opens in your <b>default system browser</"
+"b> instead of a new tab inside Unify."
+msgstr ""
+"Quando um link num serviço abre numa nova janela ou separador (por "
+"exemplo, links com <b>target=\"_blank\"</b>), este é aberto no seu "
+"<b>navegador do sistema</b> em vez de um novo separador dentro do Unify."
+
+#: src/qml/dialogs/TipsDialog.qml:62
+#, kde-format
+msgid "Other Tips"
+msgstr "Outras Dicas"
+
+#: src/qml/dialogs/TipsDialog.qml:69
+#, kde-format
+msgid ""
+"• <b>Right-click</b> a service icon to access quick actions (edit, disable, "
+"delete)<br>"
+msgstr ""
+"• Clique com o <b>botão direito</b> num ícone de serviço para aceder a "
+"ações rápidas (editar, desativar, eliminar)<br>"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:25
+#: src/qml/drawers/WorkspaceDrawer.qml:69
+#, kde-format
+msgid "Edit Workspace"
+msgstr "Editar Espaço de Trabalho"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:25
+#: src/qml/drawers/WorkspaceDrawer.qml:79
+#, kde-format
+msgid "Add Workspace"
+msgstr "Adicionar Espaço de Trabalho"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:32
+#, kde-format
+msgid "Save"
+msgstr "Guardar"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:32
+#, kde-format
+msgid "Add"
+msgstr "Adicionar"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:67
+#, kde-format
+msgid "Workspace Name:"
+msgstr "Nome do Espaço de Trabalho:"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:68
+#, kde-format
+msgid "Enter workspace name"
+msgstr "Introduza o nome do espaço de trabalho"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:75
+#, kde-format
+msgid "Icon:"
+msgstr "Ícone:"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:77
+#, kde-format
+msgid "Choose…"
+msgstr "Escolher…"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:82
+#, kde-format
+msgid "Choose icon"
+msgstr "Escolher ícone"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:88
+#: src/qml/dialogs/WorkspaceDialog.qml:101
+#, kde-format
+msgid "Isolated Storage:"
+msgstr "Armazenamento Isolado:"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:89
+#, kde-format
+msgid "Use isolated storage for this workspace"
+msgstr "Utilizar armazenamento isolado para este espaço de trabalho"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:95
+#, kde-format
+msgid ""
+"Services in this workspace will have separate cookies, storage, and "
+"authentication from other workspaces. This cannot be changed after creation."
+msgstr ""
+"Os serviços neste espaço de trabalho terão cookies, armazenamento e "
+"autenticação separados dos outros espaços de trabalho. Isto não pode ser "
+"alterado depois de criado."
+
+#: src/qml/dialogs/WorkspaceDialog.qml:102
+#, kde-format
+msgid "Enabled (cannot be changed)"
+msgstr "Ativado (não pode ser alterado)"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:120
+#: src/qml/dialogs/WorkspaceDialog.qml:140
+#, kde-format
+msgid "Delete Workspace"
+msgstr "Eliminar Espaço de Trabalho"
+
+#: src/qml/dialogs/WorkspaceDialog.qml:145
+#, kde-format
+msgid ""
+"Are you sure you want to delete this workspace? All services within it will "
+"also be removed. This action cannot be undone."
+msgstr ""
+"Tem a certeza de que deseja eliminar este espaço de trabalho? Todos os "
+"serviços nele contidos também serão removidos. Esta ação não pode ser "
+"desfeita."
+
+#: src/qml/drawers/WorkspaceDrawer.qml:24
+#, kde-format
+msgid "Favorites (Ctrl+B)"
+msgstr "Favoritos (Ctrl+B)"
+
+#: src/qml/drawers/WorkspaceDrawer.qml:53
+#, kde-format
+msgid "${ws}"
+msgstr "${ws}"
+
+#: src/qml/drawers/WorkspaceDrawer.qml:101
+#, kde-format
+msgid "Tips"
+msgstr "Dicas"
+
+#: src/qml/settings/SettingsAppearance.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr "Aparência"
+
+#: src/qml/settings/SettingsAppearance.qml:18
+#, kde-format
+msgctxt "@title:group"
+msgid "Sidebar:"
+msgstr "Barra Lateral:"
+
+#: src/qml/settings/SettingsAppearance.qml:23
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Horizontal Sidebar:"
+msgstr "Barra Lateral Horizontal:"
+
+#: src/qml/settings/SettingsAppearance.qml:24
+#, kde-format
+msgctxt "@option:check"
+msgid "Place sidebar on top"
+msgstr "Colocar a barra lateral no topo"
+
+#: src/qml/settings/SettingsAppearance.qml:34
+#, kde-format
+msgctxt "@label:combobox"
+msgid "Sidebar Size:"
+msgstr "Tamanho da Barra Lateral:"
+
+#: src/qml/settings/SettingsAppearance.qml:36
+#, kde-format
+msgctxt "Sidebar size preset"
+msgid "Tiny"
+msgstr "Minúsculo"
+
+#: src/qml/settings/SettingsAppearance.qml:37
+#, kde-format
+msgctxt "Sidebar size preset"
+msgid "Small"
+msgstr "Pequeno"
+
+#: src/qml/settings/SettingsAppearance.qml:38
+#, kde-format
+msgctxt "Sidebar size preset"
+msgid "Normal"
+msgstr "Normal"
+
+#: src/qml/settings/SettingsAppearance.qml:39
+#, kde-format
+msgctxt "Sidebar size preset"
+msgid "Big"
+msgstr "Grande"
+
+#: src/qml/settings/SettingsAppearance.qml:58
+#, kde-format
+msgctxt "@title:group"
+msgid "Header:"
+msgstr "Cabeçalho:"
+
+#: src/qml/settings/SettingsAppearance.qml:63
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Hide Header:"
+msgstr "Ocultar Cabeçalho:"
+
+#: src/qml/settings/SettingsAppearance.qml:64
+#, kde-format
+msgctxt "@option:check"
+msgid "Hide application header (Ctrl+H)"
+msgstr "Ocultar o cabeçalho da aplicação (Ctrl+H)"
+
+#: src/qml/settings/SettingsAppearance.qml:74
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Show Zoom Controls:"
+msgstr "Mostrar Controlos de Zoom:"
+
+#: src/qml/settings/SettingsAppearance.qml:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Zoom buttons in header"
+msgstr "Botões de zoom no cabeçalho"
+
+#: src/qml/settings/SettingsAppearance.qml:82
+#, kde-format
+msgid "You can still zoom using Ctrl + Mouse Scroll"
+msgstr "Ainda pode ampliar utilizando Ctrl + Roda do Rato"
+
+#: src/qml/settings/SettingsAppearance.qml:91
+#, kde-format
+msgctxt "@title:group"
+msgid "Workspaces:"
+msgstr "Espaços de Trabalho:"
+
+#: src/qml/settings/SettingsAppearance.qml:96
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Show Workspaces Bar:"
+msgstr "Mostrar Barra de Espaços de Trabalho:"
+
+#: src/qml/settings/SettingsAppearance.qml:97
+#, kde-format
+msgctxt "@option:check"
+msgid "Always visible"
+msgstr "Sempre visível"
+
+#: src/qml/settings/SettingsBehavior.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "Behavior"
+msgstr "Comportamento"
+
+#: src/qml/settings/SettingsBehavior.qml:18
+#, kde-format
+msgctxt "@title:group"
+msgid "Language:"
+msgstr "Idioma:"
+
+#: src/qml/settings/SettingsBehavior.qml:24
+#, kde-format
+msgctxt "@label:combobox"
+msgid "App Language:"
+msgstr "Idioma da Aplicação:"
+
+#: src/qml/settings/SettingsBehavior.qml:39
+#, kde-format
+msgid "Restart Unify to apply the new language"
+msgstr "Reinicie o Unify para aplicar o novo idioma"
+
+#: src/qml/settings/SettingsBehavior.qml:47
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Spellcheck:"
+msgstr "Corretor Ortográfico:"
+
+#: src/qml/settings/SettingsBehavior.qml:48
+#, kde-format
+msgctxt "@option:check"
+msgid "Check spelling while typing"
+msgstr "Verificar a ortografia enquanto escreve"
+
+#: src/qml/settings/SettingsBehavior.qml:58
+#, kde-format
+msgctxt "@title:group"
+msgid "Audio:"
+msgstr "Áudio:"
+
+#: src/qml/settings/SettingsBehavior.qml:63
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Mute All:"
+msgstr "Silenciar Todos:"
+
+#: src/qml/settings/SettingsBehavior.qml:65
+#, kde-format
+msgctxt "@option:check"
+msgid "All services are muted"
+msgstr "Todos os serviços estão silenciados"
+
+#: src/qml/settings/SettingsBehavior.qml:66
+#, kde-format
+msgctxt "@option:check"
+msgid "Mute all services at once"
+msgstr "Silenciar todos os serviços de uma vez"
+
+#: src/qml/settings/SettingsBehavior.qml:76
+#, kde-format
+msgctxt "@title:group"
+msgid "Downloads:"
+msgstr "Transferências:"
+
+#: src/qml/settings/SettingsBehavior.qml:81
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Confirm Downloads:"
+msgstr "Confirmar Transferências:"
+
+#: src/qml/settings/SettingsBehavior.qml:82
+#, kde-format
+msgctxt "@option:check"
+msgid "Ask before downloading files"
+msgstr "Perguntar antes de transferir ficheiros"
+
+#: src/qml/settings/SettingsBehavior.qml:92
+#, kde-format
+msgctxt "@title:group"
+msgid "System:"
+msgstr "Sistema:"
+
+#: src/qml/settings/SettingsBehavior.qml:97
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "System Tray:"
+msgstr "Área de Notificação:"
+
+#: src/qml/settings/SettingsBehavior.qml:98
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep running in background"
+msgstr "Continuar em execução em segundo plano"
+
+#: src/qml/settings/SettingsBehavior.qml:115
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Autostart:"
+msgstr "Iniciar Automaticamente:"
+
+#: src/qml/settings/SettingsBehavior.qml:116
+#, kde-format
+msgctxt "@option:check"
+msgid "Launch on system start"
+msgstr "Iniciar com o sistema"
+
+#: src/qml/settings/SettingsPage.qml:11
+#, kde-format
+msgctxt "@title"
+msgid "Settings"
+msgstr "Definições"
+
+#: src/qml/settings/SettingsPage.qml:60
+#, kde-format
+msgctxt "@action:button"
+msgid "Appearance"
+msgstr "Aparência"
+
+#: src/qml/settings/SettingsPage.qml:61
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Sidebar, header, and visual layout"
+msgstr "Barra lateral, cabeçalho e disposição visual"
+
+#: src/qml/settings/SettingsPage.qml:73
+#, kde-format
+msgctxt "@action:button"
+msgid "Behavior"
+msgstr "Comportamento"
+
+#: src/qml/settings/SettingsPage.qml:74
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Audio, downloads, tray, and autostart"
+msgstr "Áudio, transferências, área de notificação e início automático"
+
+#: src/qml/settings/SettingsPage.qml:86
+#, kde-format
+msgctxt "@action:button"
+msgid "Widevine (DRM)"
+msgstr "Widevine (DRM)"
+
+#: src/qml/settings/SettingsPage.qml:87
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Install and manage Widevine CDM"
+msgstr "Instalar e gerir o Widevine CDM"
+
+#: src/qml/settings/SettingsWidevine.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "Widevine (DRM)"
+msgstr "Widevine (DRM)"
+
+#: src/qml/settings/SettingsWidevine.qml:22
+#, kde-format
+msgid ""
+"Some streaming services (Spotify, Netflix, Prime Video, etc.) require "
+"Widevine CDM to play DRM-protected content. Widevine is a Google proprietary "
+"library that cannot be bundled with the app."
+msgstr ""
+"Alguns serviços de streaming (Spotify, Netflix, Prime Video, etc.) exigem o "
+"Widevine CDM para reproduzir conteúdo protegido por DRM. O Widevine é uma "
+"biblioteca proprietária da Google que não pode ser incluída na aplicação."
+
+#: src/qml/settings/SettingsWidevine.qml:32
+#, kde-format
+msgid "Status: Unknown"
+msgstr "Estado: Desconhecido"
+
+#: src/qml/settings/SettingsWidevine.qml:33
+#, kde-format
+msgid "Status: Installing..."
+msgstr "Estado: A instalar..."
+
+#: src/qml/settings/SettingsWidevine.qml:34
+#, kde-format
+msgid "Status: Installed (version %1)"
+msgstr "Estado: Instalado (versão %1)"
+
+#: src/qml/settings/SettingsWidevine.qml:35
+#, kde-format
+msgid "Status: Not installed"
+msgstr "Estado: Não instalado"
+
+#: src/qml/settings/SettingsWidevine.qml:45
+#, kde-format
+msgid "Reinstall Widevine"
+msgstr "Reinstalar Widevine"
+
+#: src/qml/settings/SettingsWidevine.qml:45
+#, kde-format
+msgid "Install Widevine"
+msgstr "Instalar Widevine"
+
+#: src/qml/settings/SettingsWidevine.qml:63
+#, kde-format
+msgid "Uninstall"
+msgstr "Desinstalar"
+
+#: src/qml/settings/SettingsWidevine.qml:80
+#, kde-format
+msgid ""
+"After installing or uninstalling, restart Unify for changes to take effect."
+msgstr ""
+"Depois de instalar ou desinstalar, reinicie o Unify para que as alterações "
+"tenham efeito."
+
+#: src/qml/settings/SettingsWidevine.qml:91
+#, kde-format
+msgid "Widevine installation started. This may take a moment..."
+msgstr "Instalação do Widevine iniciada. Isto pode demorar um pouco..."
+
+#: src/ui/trayiconmanager.cpp:54
+#, kde-format
+msgid "Unify"
+msgstr "Unify"
+
+#: src/ui/trayiconmanager.cpp:66
+#, kde-format
+msgid "Show Unify"
+msgstr "Mostrar Unify"
+
+#: src/ui/trayiconmanager.cpp:72
+#, kde-format
+msgid "Hide Unify"
+msgstr "Ocultar Unify"
+
+#: src/ui/trayiconmanager.cpp:80
+#, kde-format
+msgid "Quit Unify"
+msgstr "Sair do Unify"
+
+#: src/utils/widevinemanager.cpp:136
+#, kde-format
+msgid "Fetching Widevine metadata..."
+msgstr "A obter metadados do Widevine..."
+
+#: src/utils/widevinemanager.cpp:142
+#, kde-format
+msgid "Failed to create temporary directory"
+msgstr "Falha ao criar diretório temporário"
+
+#: src/utils/widevinemanager.cpp:176
+#, kde-format
+msgid "Failed to parse Widevine metadata: %1"
+msgstr "Falha ao processar metadados do Widevine: %1"
+
+#: src/utils/widevinemanager.cpp:198
+#, kde-format
+msgid "Failed to extract Widevine download information"
+msgstr "Falha ao extrair as informações de transferência do Widevine"
+
+#: src/utils/widevinemanager.cpp:210
+#, kde-format
+msgid "Widevine %1 is already installed."
+msgstr "O Widevine %1 já está instalado."
+
+#: src/utils/widevinemanager.cpp:215
+#, kde-format
+msgid "Downloading Widevine CDM %1..."
+msgstr "A transferir o Widevine CDM %1..."
+
+#: src/utils/widevinemanager.cpp:245
+#, kde-format
+msgid "Extracting Widevine CDM..."
+msgstr "A extrair o Widevine CDM..."
+
+#: src/utils/widevinemanager.cpp:255 src/utils/widevinemanager.cpp:264
+#, kde-format
+msgid "Failed to save downloaded file"
+msgstr "Falha ao guardar o ficheiro transferido"
+
+#: src/utils/widevinemanager.cpp:276
+#, kde-format
+msgid "Failed to extract Widevine CDM archive"
+msgstr "Falha ao extrair o arquivo do Widevine CDM"
+
+#: src/utils/widevinemanager.cpp:281
+#, kde-format
+msgid "Installing Widevine files..."
+msgstr "A instalar ficheiros do Widevine..."
+
+#: src/utils/widevinemanager.cpp:286
+#, kde-format
+msgid "Failed to install Widevine files"
+msgstr "Falha ao instalar os ficheiros do Widevine"
+
+#: src/utils/widevinemanager.cpp:294
+#, kde-format
+msgid ""
+"Widevine %1 installed successfully! Please restart Unify to enable DRM "
+"content playback."
+msgstr ""
+"Widevine %1 instalado com sucesso! Reinicie o Unify para ativar a "
+"reprodução de conteúdo com DRM."
+
+#: src/utils/widevinemanager.cpp:308
+#, kde-format
+msgid "Network error: %1"
+msgstr "Erro de rede: %1"
+
+#: src/utils/widevinemanager.cpp:437
+#, kde-format
+msgid "Configuring Flatpak environment..."
+msgstr "A configurar o ambiente Flatpak..."
+
+#: src/utils/widevinemanager.cpp:504
+#, kde-format
+msgid "Failed to remove Widevine files"
+msgstr "Falha ao remover os ficheiros do Widevine"
+
+#: src/utils/widevinemanager.cpp:526
+#, kde-format
+msgid ""
+"Widevine uninstalled successfully. Please restart Unify for changes to take "
+"effect."
+msgstr ""
+"Widevine desinstalado com sucesso. Reinicie o Unify para que as alterações "
+"tenham efeito."

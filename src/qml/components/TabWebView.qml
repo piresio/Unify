@@ -20,7 +20,6 @@ WebEngineView {
     signal tabTitleChanged(string title)
     signal audioStateChanged(string serviceId, bool isPlaying)
     signal fullscreenRequested(var webEngineView, bool toggleOn)
-    signal newTabRequested(url url)
     signal zoomUpdated(real zoomFactor)
     signal notificationCountFromContent(string serviceId, int count)
 
@@ -102,12 +101,9 @@ WebEngineView {
             return;
         }
 
-        var ctrlPressed = typeof keyEventFilter !== 'undefined' && keyEventFilter && keyEventFilter.ctrlPressed;
-        if (ctrlPressed) {
-            Qt.openUrlExternally(requestedUrl);
-        } else {
-            webView.newTabRequested(requestedUrl);
-        }
+        // Links that would open a new window/tab (target="_blank", window.open(), etc.)
+        // go to the user's default OS browser instead of an in-app tab.
+        Qt.openUrlExternally(requestedUrl);
     }
 
     onFullScreenRequested: function (request) {

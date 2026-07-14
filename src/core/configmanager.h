@@ -28,6 +28,8 @@ class ConfigManager : public QObject
     Q_PROPERTY(bool autostartEnabled READ autostartEnabled WRITE setAutostartEnabled NOTIFY autostartEnabledChanged)
     Q_PROPERTY(bool hideHeader READ hideHeader WRITE setHideHeader NOTIFY hideHeaderChanged)
     Q_PROPERTY(QString sidebarSizePreset READ sidebarSizePreset WRITE setSidebarSizePreset NOTIFY sidebarSizePresetChanged)
+    Q_PROPERTY(QString uiLanguage READ uiLanguage WRITE setUiLanguage NOTIFY uiLanguageChanged)
+    Q_PROPERTY(bool spellCheckEnabled READ spellCheckEnabled WRITE setSpellCheckEnabled NOTIFY spellCheckEnabledChanged)
 
 public:
     explicit ConfigManager(QObject *parent = nullptr);
@@ -109,6 +111,21 @@ public:
     QString sidebarSizePreset() const;
     void setSidebarSizePreset(const QString &preset);
 
+    // UI language override. "system" (the default) follows the desktop locale;
+    // any other value forces that language regardless of the system locale, so
+    // translators/users can preview a language without changing their whole
+    // desktop. Takes effect after restarting the application.
+    QString uiLanguage() const;
+    void setUiLanguage(const QString &language);
+    Q_INVOKABLE QVariantList availableUiLanguages() const;
+
+    // Spellcheck for text typed inside web services.
+    bool spellCheckEnabled() const;
+    void setSpellCheckEnabled(bool enabled);
+    // Dictionaries QtWebEngine should load: the system locale plus an English
+    // fallback, so mixed-language typing still gets checked.
+    Q_INVOKABLE QStringList spellCheckLanguages() const;
+
     Q_INVOKABLE void saveSettings();
     Q_INVOKABLE void loadSettings();
 
@@ -149,6 +166,8 @@ Q_SIGNALS:
     void autostartEnabledChanged();
     void hideHeaderChanged();
     void sidebarSizePresetChanged();
+    void uiLanguageChanged();
+    void spellCheckEnabledChanged();
 
 private:
     void updateWorkspacesList();
@@ -172,6 +191,8 @@ private:
     bool m_autostartEnabled = false;
     bool m_hideHeader = false;
     QString m_sidebarSizePreset = QStringLiteral("normal");
+    QString m_uiLanguage = QStringLiteral("system");
+    bool m_spellCheckEnabled = true;
 };
 
 #endif // CONFIGMANAGER_H

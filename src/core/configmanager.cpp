@@ -1,10 +1,12 @@
 #include "configmanager.h"
+#include <KLocalizedString>
 #include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusObjectPath>
 #include <QDBusReply>
 #include <QDebug>
+#include <QLocale>
 #include <QUuid>
 
 // Define special workspace constants
@@ -437,6 +439,60 @@ void ConfigManager::setSidebarSizePreset(const QString &preset)
     }
 }
 
+QString ConfigManager::uiLanguage() const
+{
+    return m_uiLanguage;
+}
+
+void ConfigManager::setUiLanguage(const QString &language)
+{
+    if (m_uiLanguage != language) {
+        m_uiLanguage = language;
+        Q_EMIT uiLanguageChanged();
+        saveSettings();
+    }
+}
+
+QVariantList ConfigManager::availableUiLanguages() const
+{
+    // Kept in sync by hand with po/*.po. Native names are not translated on
+    // purpose (a speaker of the language should always recognize their own).
+    return {
+        QVariantMap{{QStringLiteral("code"), QStringLiteral("system")}, {QStringLiteral("name"), i18nc("Language selection", "System Default")}},
+        QVariantMap{{QStringLiteral("code"), QStringLiteral("en")}, {QStringLiteral("name"), QStringLiteral("English")}},
+        QVariantMap{{QStringLiteral("code"), QStringLiteral("es")}, {QStringLiteral("name"), QStringLiteral("Español")}},
+        QVariantMap{{QStringLiteral("code"), QStringLiteral("nl")}, {QStringLiteral("name"), QStringLiteral("Nederlands")}},
+        QVariantMap{{QStringLiteral("code"), QStringLiteral("pt")}, {QStringLiteral("name"), QStringLiteral("Português")}},
+    };
+}
+
+bool ConfigManager::spellCheckEnabled() const
+{
+    return m_spellCheckEnabled;
+}
+
+void ConfigManager::setSpellCheckEnabled(bool enabled)
+{
+    if (m_spellCheckEnabled != enabled) {
+        m_spellCheckEnabled = enabled;
+        Q_EMIT spellCheckEnabledChanged();
+        saveSettings();
+    }
+}
+
+QStringList ConfigManager::spellCheckLanguages() const
+{
+    QStringList langs;
+    const QString systemLang = QLocale::system().name().replace(QLatin1Char('_'), QLatin1Char('-'));
+    if (!systemLang.isEmpty() && systemLang != QStringLiteral("C")) {
+        langs.append(systemLang);
+    }
+    if (!langs.contains(QStringLiteral("en-US"))) {
+        langs.append(QStringLiteral("en-US"));
+    }
+    return langs;
+}
+
 void ConfigManager::addService(const QVariantMap &service)
 {
     QVariantMap newService = service;
@@ -721,6 +777,8 @@ void ConfigManager::saveSettings()
     m_settings.setValue(QStringLiteral("autostartEnabled"), m_autostartEnabled);
     m_settings.setValue(QStringLiteral("hideHeader"), m_hideHeader);
     m_settings.setValue(QStringLiteral("sidebarSizePreset"), m_sidebarSizePreset);
+    m_settings.setValue(QStringLiteral("uiLanguage"), m_uiLanguage);
+    m_settings.setValue(QStringLiteral("spellCheckEnabled"), m_spellCheckEnabled);
     m_settings.endGroup();
 
     m_settings.sync();
@@ -791,6 +849,8 @@ void ConfigManager::loadSettings()
     m_autostartEnabled = m_settings.value(QStringLiteral("autostartEnabled"), false).toBool();
     m_hideHeader = m_settings.value(QStringLiteral("hideHeader"), false).toBool();
     m_sidebarSizePreset = m_settings.value(QStringLiteral("sidebarSizePreset"), QStringLiteral("normal")).toString();
+    m_uiLanguage = m_settings.value(QStringLiteral("uiLanguage"), QStringLiteral("system")).toString();
+    m_spellCheckEnabled = m_settings.value(QStringLiteral("spellCheckEnabled"), true).toBool();
     m_settings.endGroup();
 
     // Only update workspaces list if it's empty (first run)

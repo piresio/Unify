@@ -163,11 +163,6 @@ Item {
             view.fullscreenRequested(webEngineView, toggleOn);
         });
 
-        tabView.newTabRequested.connect(function(url) {
-            var newTabId = createTab(url, "", false);
-            showTab(newTabId);
-        });
-
         tabView.zoomUpdated.connect(function(zoomFactor) {
             if (Math.abs(view.zoomFactor - zoomFactor) > 0.001) {
                 view.zoomFactor = zoomFactor;

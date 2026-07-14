@@ -604,6 +604,10 @@ Item {
             offTheRecord: false
             httpCacheType: WebEngineProfile.DiskHttpCache
             persistentCookiesPolicy: WebEngineProfile.ForcePersistentCookies
+
+            // Spellcheck for text typed inside web services
+            spellCheckEnabled: configManager ? configManager.spellCheckEnabled : true
+            spellCheckLanguages: configManager ? configManager.spellCheckLanguages() : []
         }
     }
 }

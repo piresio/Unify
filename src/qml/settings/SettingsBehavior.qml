@@ -15,6 +15,46 @@ Kirigami.ScrollablePage {
         anchors.fill: parent
 
         Kirigami.Separator {
+            Kirigami.FormData.label: i18nc("@title:group", "Language:")
+            Kirigami.FormData.isSection: true
+        }
+
+        QQC2.ComboBox {
+            id: languageComboBox
+            Kirigami.FormData.label: i18nc("@label:combobox", "App Language:")
+            model: configManager ? configManager.availableUiLanguages() : []
+            textRole: "name"
+            valueRole: "code"
+            currentIndex: {
+                var lang = configManager ? configManager.uiLanguage : "system";
+                for (var i = 0; i < model.length; i++) {
+                    if (model[i].code === lang) return i;
+                }
+                return 0;
+            }
+            onActivated: function (index) {
+                if (configManager && configManager.uiLanguage !== model[index].code) {
+                    configManager.uiLanguage = model[index].code;
+                    applicationWindow().showPassiveNotification(
+                        i18n("Restart Unify to apply the new language"),
+                        5000
+                    );
+                }
+            }
+        }
+
+        QQC2.CheckBox {
+            Kirigami.FormData.label: i18nc("@label:checkbox", "Spellcheck:")
+            text: i18nc("@option:check", "Check spelling while typing")
+            checked: configManager ? configManager.spellCheckEnabled : true
+            onCheckedChanged: {
+                if (configManager) {
+                    configManager.spellCheckEnabled = checked;
+                }
+            }
+        }
+
+        Kirigami.Separator {
             Kirigami.FormData.label: i18nc("@title:group", "Audio:")
             Kirigami.FormData.isSection: true
         }

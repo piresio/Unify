@@ -133,6 +133,13 @@ int main(int argc, char *argv[])
     // Create config manager instance
     ConfigManager *configManager = new ConfigManager(&app);
 
+    // Force a specific UI language when the user picked one in Settings, overriding
+    // the system locale. Must happen before the QML engine loads any i18n() calls.
+    const QString uiLanguage = configManager->uiLanguage();
+    if (!uiLanguage.isEmpty() && uiLanguage != QStringLiteral("system")) {
+        KLocalizedString::setLanguages({uiLanguage});
+    }
+
     // Create tray icon manager instance
     TrayIconManager *trayIconManager = new TrayIconManager(&app);
 
