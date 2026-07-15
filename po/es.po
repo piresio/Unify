@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Unify 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-14 21:13+0000\n"
+"POT-Creation-Date: 2026-07-15 08:34+0000\n"
 "PO-Revision-Date: 2026-02-01 12:33+0100\n"
 "Last-Translator: David Astillero Pérez <dastillero@gmail.com>\n"
 "Language-Team: Spanish <>\n"
@@ -243,6 +243,26 @@ msgstr "Cargando %1..."
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Menu"
+msgstr ""
+
+#: src/qml/components/TabWebView.qml:134
+#, kde-format
+msgid "Cut"
+msgstr ""
+
+#: src/qml/components/TabWebView.qml:139
+#, kde-format
+msgid "Copy"
+msgstr ""
+
+#: src/qml/components/TabWebView.qml:144
+#, kde-format
+msgid "Paste"
+msgstr ""
+
+#: src/qml/components/TabWebView.qml:149
+#, kde-format
+msgid "Select All"
 msgstr ""
 
 #: src/qml/components/WebViewStack.qml:590

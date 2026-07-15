@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Unify 0.7.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-14 21:13+0000\n"
+"POT-Creation-Date: 2026-07-15 08:34+0000\n"
 "PO-Revision-Date: 2026-07-14 21:13+0000\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese <>\n"
@@ -229,7 +229,9 @@ msgstr "Serviço Desativado"
 #: src/qml/components/ServiceWebView.qml:382
 #, kde-format
 msgid "This service is currently disabled. Enable it to use this web service."
-msgstr "Este serviço está atualmente desativado. Ative-o para utilizar este serviço web."
+msgstr ""
+"Este serviço está atualmente desativado. Ative-o para utilizar este serviço "
+"web."
 
 #: src/qml/components/ServiceWebView.qml:389
 #, kde-format
@@ -241,6 +243,26 @@ msgstr "A carregar %1..."
 msgctxt "@info:tooltip"
 msgid "Menu"
 msgstr "Menu"
+
+#: src/qml/components/TabWebView.qml:134
+#, kde-format
+msgid "Cut"
+msgstr "Recortar"
+
+#: src/qml/components/TabWebView.qml:139
+#, kde-format
+msgid "Copy"
+msgstr "Copiar"
+
+#: src/qml/components/TabWebView.qml:144
+#, kde-format
+msgid "Paste"
+msgstr "Colar"
+
+#: src/qml/components/TabWebView.qml:149
+#, kde-format
+msgid "Select All"
+msgstr "Selecionar Tudo"
 
 #: src/qml/components/WebViewStack.qml:590
 #, kde-format
@@ -255,7 +277,9 @@ msgstr "Sem serviços neste espaço de trabalho"
 #: src/qml/components/WebViewStack.qml:591
 #, kde-format
 msgid "Right-click on any service and select 'Add to Favorites' to see it here"
-msgstr "Clique com o botão direito num serviço e selecione \"Adicionar aos Favoritos\" para o ver aqui"
+msgstr ""
+"Clique com o botão direito num serviço e selecione \"Adicionar aos "
+"Favoritos\" para o ver aqui"
 
 #: src/qml/components/WebViewStack.qml:591
 #, kde-format
@@ -539,9 +563,9 @@ msgid ""
 "with <b>target=\"_blank\"</b>), it opens in your <b>default system browser</"
 "b> instead of a new tab inside Unify."
 msgstr ""
-"Quando um link num serviço abre numa nova janela ou separador (por "
-"exemplo, links com <b>target=\"_blank\"</b>), este é aberto no seu "
-"<b>navegador do sistema</b> em vez de um novo separador dentro do Unify."
+"Quando um link num serviço abre numa nova janela ou separador (por exemplo, "
+"links com <b>target=\"_blank\"</b>), este é aberto no seu <b>navegador do "
+"sistema</b> em vez de um novo separador dentro do Unify."
 
 #: src/qml/dialogs/TipsDialog.qml:62
 #, kde-format
@@ -554,8 +578,8 @@ msgid ""
 "• <b>Right-click</b> a service icon to access quick actions (edit, disable, "
 "delete)<br>"
 msgstr ""
-"• Clique com o <b>botão direito</b> num ícone de serviço para aceder a "
-"ações rápidas (editar, desativar, eliminar)<br>"
+"• Clique com o <b>botão direito</b> num ícone de serviço para aceder a ações "
+"rápidas (editar, desativar, eliminar)<br>"
 
 #: src/qml/dialogs/WorkspaceDialog.qml:25
 #: src/qml/drawers/WorkspaceDrawer.qml:69
@@ -1063,8 +1087,8 @@ msgid ""
 "Widevine %1 installed successfully! Please restart Unify to enable DRM "
 "content playback."
 msgstr ""
-"Widevine %1 instalado com sucesso! Reinicie o Unify para ativar a "
-"reprodução de conteúdo com DRM."
+"Widevine %1 instalado com sucesso! Reinicie o Unify para ativar a reprodução "
+"de conteúdo com DRM."
 
 #: src/utils/widevinemanager.cpp:308
 #, kde-format

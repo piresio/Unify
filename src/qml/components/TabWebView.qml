@@ -106,6 +106,52 @@ WebEngineView {
         Qt.openUrlExternally(requestedUrl);
     }
 
+    onContextMenuRequested: function (request) {
+        request.accepted = true;
+        contextMenu.request = request;
+        contextMenu.popup();
+    }
+
+    QQC2.Menu {
+        id: contextMenu
+        property var request: null
+
+        Instantiator {
+            model: contextMenu.request && contextMenu.request.misspelledWord ? contextMenu.request.spellCheckerSuggestions : []
+            delegate: QQC2.MenuItem {
+                text: modelData
+                onTriggered: webView.replaceMisspelledWord(modelData)
+            }
+            onObjectAdded: (index, object) => contextMenu.insertItem(index, object)
+            onObjectRemoved: (index, object) => contextMenu.removeItem(object)
+        }
+
+        QQC2.MenuSeparator {
+            visible: !!(contextMenu.request && contextMenu.request.misspelledWord)
+        }
+
+        QQC2.MenuItem {
+            text: i18n("Cut")
+            visible: !!(contextMenu.request && (contextMenu.request.editFlags & WebEngineContextMenuRequest.CanCut))
+            onTriggered: webView.triggerWebAction(WebEngineView.Cut)
+        }
+        QQC2.MenuItem {
+            text: i18n("Copy")
+            visible: !!(contextMenu.request && (contextMenu.request.editFlags & WebEngineContextMenuRequest.CanCopy))
+            onTriggered: webView.triggerWebAction(WebEngineView.Copy)
+        }
+        QQC2.MenuItem {
+            text: i18n("Paste")
+            visible: !!(contextMenu.request && (contextMenu.request.editFlags & WebEngineContextMenuRequest.CanPaste))
+            onTriggered: webView.triggerWebAction(WebEngineView.Paste)
+        }
+        QQC2.MenuItem {
+            text: i18n("Select All")
+            visible: !!(contextMenu.request && (contextMenu.request.editFlags & WebEngineContextMenuRequest.CanSelectAll))
+            onTriggered: webView.triggerWebAction(WebEngineView.SelectAll)
+        }
+    }
+
     onFullScreenRequested: function (request) {
         request.accept();
         webView.fullscreenRequested(webView, request.toggleOn);
